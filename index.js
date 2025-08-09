@@ -42,3 +42,4 @@ app.get('/', (req, res) => {
 app.listen(port, () => {
     console.log(`Sunucu port ${port} üzerinde çalışıyor.`);
 });
+
